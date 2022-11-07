@@ -17,6 +17,6 @@ Als Bibliothek soll OpenCV benutzt werden, um eine Schilderkennung möglich zu m
 
 Probleme, die dabei auftreten, sind:
 
-    Straßenverkehrsregeln: z.B. aufheben der Geschwindigkeit nach einer Kreuzung Innerorts
-    Rechtslage: Die Aufnahme des Straßenverkehrs durch eine Kamera
-    Handy am Steuer: Wann darf die App benutzt werden
+* Straßenverkehrsregeln: z.B. aufheben der Geschwindigkeit nach einer Kreuzung Innerorts
+* Rechtslage: Die Aufnahme des Straßenverkehrs durch eine Kamera
+* Handy am Steuer: Wann darf die App benutzt werden
