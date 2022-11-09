@@ -1,0 +1,1 @@
+[Proof_of_Concept_V1](https://github.com/robertKlein02/EPWS2223-Notzon-Al_Dakhel_Allah-Klein/blob/master/Artefakte/Proof_of_Concept_V1.pdf)
