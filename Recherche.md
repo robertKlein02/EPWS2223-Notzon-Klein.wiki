@@ -19,6 +19,10 @@ Da wir mit diesem Projekt einen bestimmten Zweck verfolgen und keine Daten dauer
 <br>
 
 # Alleinstellungsmerkmal
+<br>
+
+<br>
+<br>
 
 # Alternative Technologien
 Die Hauptfunktion der App ist die Erkennung von Straßenschildern, die einen Einfluss auf die maximale Geschwindigkeit, die man fahren darf, haben. OpenCV ist durch die Möglichkeit Objekte mit der Smartphone-Kamera zu erkennen die erste Wahl gewesen, aber es gibt weitere Möglichkeiten, die für die App infrage gekommen wären oder möglicherweise im späteren Projektverlauf noch eingesetzt werden.
