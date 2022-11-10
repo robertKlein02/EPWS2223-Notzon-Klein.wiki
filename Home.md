@@ -31,17 +31,7 @@ Als Bibliothek soll OpenCV benutzt werden, um eine Schilderkennung möglich zu m
 * Rechtslage: Die Aufnahme des Straßenverkehrs durch eine Kamera
 * Handy am Steuer: Wann darf die App benutzt werden
 
-<br>
-<br>
 
-# Alleinstellungsmerkmal
 
-<br>
-<br>
-
-# Zielhierarchie
-
-<br>
-<br>
 
 
