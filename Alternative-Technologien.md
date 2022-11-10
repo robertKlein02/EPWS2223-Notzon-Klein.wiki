@@ -11,3 +11,13 @@ Die Hauptfunktion der App ist die Erkennung von Straßenschildern, die einen Ein
 * **SimpleCV**
   * Ist Kostenlos
   * Nur in Python verwendbar
+* **Google ML Kit - Texterkennung**
+  * Ist Kostenlos
+  * Kann Texte von Schildern erkennen (z.B. Km/h Begrenzungen)
+
+**Cloud Vision und AWS** fallen aus den möglichen Technologien für dieses Projekt raus. Obwohl sie eine gute Erkennung von Objekten haben, die im sich bewegenden Auto der App zugutekommen würde, sind die Kosten, die durch die Nutzung entstehen für uns nicht zielführend. Die App soll eine kostengünstige Alternative zu anderen Systemen wie Navigationssysteme oder OnBoard Technologien im Auto sein und monatliche oder jährliche Ausgaben würden uns zwingen ein Abo einzuführen, was nicht stattfinden soll.
+Außerdem muss eine Internetverbindung bestehen, um Bilder auswerten zu können, was die das Anzeigen der derzeitigen Maximalgeschwindigkeit verlangsamt oder sogar ganz aussetzten, kann.
+
+**SimpleCV** ist von den Funktionen, der Offline Nutzung und da es kostenlos ist, für das Projekt sehr gut geeignet, allerdings soll es in Kotlin für eine mobile Anwendung geschrieben werden und da es sich dabei um eine reine Python Bibliothek handelt, fällt es raus.
+
+**Google ML Kit** ist kostenlos und offline verfügbar. Es ist ein Software Development Kit, welches unter anderem zur Erkennung von Texten genutzt werden kann. Möglicherweise wird es im Verlauf des Projektes dafür benutzt, die Zahlen von Geschwindigkeitsschildern auslesen zu können und ist somit auf der Liste der Technologien, die verwendet werden können.
