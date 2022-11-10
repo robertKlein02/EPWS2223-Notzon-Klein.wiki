@@ -20,7 +20,26 @@ Da wir mit diesem Projekt einen bestimmten Zweck verfolgen und keine Daten dauer
 
 # Alleinstellungsmerkmal
 <br>
+## Zielgruppenfokus
+Die Wunschkunden sind alle Menschen.
+Die Fahrer, die das Transportmittel benutzen, können damit besser fahren.
+Die Menschen die unterwegs sind
+wie die Kinder zum Beispiel oder Behinderten, werden mehr Sicherheit haben.
+Junge Autofahrer mit überschaubaren Einkommen.
+Durch die Verkehrsunfallstatistik ist bekannt, dass 18- bis 24-jährige Kraftfahrzeugführer, bei der Verursachung von Unfällen eine führende Rolle spielen. So wurde etwa ein Viertel aller Verkehrsunfälle mit Personenschaden von dieser Bevölkerungsgruppe verursacht.
+Das System versucht, das Problem aufzulösen.
 
+## Ziel unserer App
+- mehr Sicherheit
+- Unfälle vermeiden und reduzieren
+- Hilft Behinderten, besser zu fahren
+- Verkehr besser regeln
+- neue Fahrer helfen
+
+## Rentabilität
+Das App ist kostenlos, so dass jeder es benutzen kann, und davon profitieren.
+Kostenlose Apps werden häufiger genutzt und sind für jeder zur Verfügung.
+Um viele Menschen von dem App profitieren können, wird unsere App kostenlos gemacht.
 <br>
 <br>
 
