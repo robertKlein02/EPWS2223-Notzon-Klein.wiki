@@ -16,6 +16,8 @@ _"Die Beobachtung mit Videokameras ist zudem nur erlaubt, soweit dies zur Wahrne
 
 Da wir mit diesem Projekt einen bestimmten Zweck verfolgen und keine Daten dauerhaft speichern, besteht auch kein Anhaltspunkt, der gegen das Interesse der Betroffen spricht.
 <br>
-</br>
-</br>
-</br>
+
+<br>
+<br>
+
+# Alleinstellungsmerkmal
