@@ -29,11 +29,6 @@
 <br>
 <br>
 
-# Zielhierarchie
-
-<br>
-<br>
-
 # Aufwandsanalyse
 
 1. Die generelle Erkennung von Objekten (Kreisen) wurde bereits umgesetzt und das Erkennen von runden Schildern ist gut umsetzbar, mit einer Texterkennung für die Geschwindigkeitszahlen darauf.
@@ -42,5 +37,10 @@
 4. Die Erkennung von Schildern, die die Geschwindigkeit begrenzen, aber nicht rund sind und mit eventuellen Einschränkungen (Mo-Fr von 7-16Uhr) ist wesentlich komplexer und wird auf Audit 4 gesetzt. Genau so mit Warnungen des Fahrers bei Überschreitung der Geschwindigkeit.
 5. Weitere Funktionen sind vorstellbar, aber werden wahrscheinlich nicht im Rahmen von EP umgesetzt werden können. Dazu wird eine Weiterentwicklung in Erwägung gezogen.
 
+<br>
+<br>
+
+# Zielhierarchie
+![Zielhierarchie](https://github.com/robertKlein02/EPWS2223-Notzon-Al_Dakhel_Allah-Klein/blob/master/Artefakte/Zielhierarchie.jpg?raw=true)
 <br>
 <br>
