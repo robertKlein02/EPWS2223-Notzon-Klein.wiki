@@ -30,3 +30,14 @@
 
 <br>
 <br>
+
+# Aufwandsanalyse
+
+Die generelle Erkennung von Objekten (Kreisen) wurde bereits umgesetzt und das Erkennen von runden Schildern ist gut umsetzbar, mit einer Texterkennung für die Geschwindigkeitszahlen darauf.
+Das erkennen, der Geschwindigkeit des Smartphones wird gerade programmiert und wird bis zum 2. Audit gut umsetzbar sein.
+Von einer Datenbank wie, die von Google Höchstgeschwindigkeiten auslesen und mit Daten aus der eigenen Datenbank vergleichen, um Koordinaten mit Geschwindigkeiten an das Smartphone zu senden, soll bis Audit 3 realisiert werden.
+Die Erkennung von Schildern, die die Geschwindigkeit begrenzen, aber nicht rund sind und mit eventuellen Einschränkungen (Mo-Fr von 7-16Uhr) ist wesentlich komplexer und wird auf Audit 4 gesetzt. Genau so mit Warnungen des Fahrers bei Überschreitung der Geschwindigkeit.
+Weitere Funktionen sind vorstellbar, aber werden wahrscheinlich nicht im Rahmen von EP umgesetzt werden können. Dazu wird eine Weiterentwicklung in Erwägung gezogen.
+
+<br>
+<br>
