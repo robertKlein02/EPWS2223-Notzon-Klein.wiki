@@ -59,7 +59,7 @@ Außerdem muss eine Internetverbindung bestehen, um Bilder auswerten zu können,
 - http://simplecv.org/
 - https://www.youtube.com/watch?v=vMaZ1ML1W9U
 
-**ML Kit: **
+**ML Kit:**
 - https://www.heise.de/developer/meldung/Machine-Learning-ML-Kit-kann-offline-uebersetzen-4422483.html
 - https://developers.google.com/ml-kit/vision/text-recognition
 
