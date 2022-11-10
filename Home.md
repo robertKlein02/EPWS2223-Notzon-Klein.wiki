@@ -37,6 +37,7 @@ Als Bibliothek soll OpenCV benutzt werden, um eine Schilderkennung möglich zu m
 # Zielhierarchie
 
 # Geschwindigkeitserkennung Smartphone
+Um die gefahrene Geschwindigkeit ermitteln zu können, wird eine durchgehende Internetverbindung benötigt. Das Smartphone bearbeitet in einem zeitlichen Intervall die Standorte des Nutzers, um die zurückgelegte Strecke zu ermitteln. Anschließend werden diese Daten auf die gewünschte Geschwindigkeitseinheit umgerechnet.
 
 # Recherche Rechtsgrundlagen
 ### Handy am Steuer benutzen
