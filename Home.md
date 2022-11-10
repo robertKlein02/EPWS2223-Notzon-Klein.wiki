@@ -58,8 +58,10 @@ Um die gefahrene Geschwindigkeit ermitteln zu können, wird eine durchgehende In
 <br>
 
 [Screenshot_Location](https://github.com/robertKlein02/EPWS2223-Notzon-Al_Dakhel_Allah-Klein/blob/master/Artefakte/Screenshot/Screenshot_Location.jpg?raw=true) (Später als Service im Hintergrund)
+
 <br>
 <br>
+
 # Recherche Rechtsgrundlagen
 ### Handy am Steuer benutzen
 _"Smartphone, Tablet & Co. dürfen Sie nur während der Fahrt benutzen, wenn Sie sie nicht in der Hand halten, sondern diese sich in einer Halterung befinden." (ADAC)_
