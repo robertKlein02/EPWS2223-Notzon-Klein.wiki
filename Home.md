@@ -38,15 +38,20 @@ Als Bibliothek soll OpenCV benutzt werden, um eine Schilderkennung möglich zu m
 
 # Geschwindigkeitserkennung Smartphone
 Um die gefahrene Geschwindigkeit ermitteln zu können, wird eine durchgehende Internetverbindung benötigt. Das Smartphone bearbeitet in einem zeitlichen Intervall die Standorte des Nutzers, um die zurückgelegte Strecke in einer bestimmten Zeit zu ermitteln. Anschließend werden diese Daten auf die gewünschte Geschwindigkeitseinheit umgerechnet.
+<br>
+[Screenshot_Location](https://github.com/robertKlein02/EPWS2223-Notzon-Al_Dakhel_Allah-Klein/blob/master/Artefakte/Screenshot/Screenshot_Location.jpg?raw=true)
 
 # Recherche Rechtsgrundlagen
 ### Handy am Steuer benutzen
-Smartphone, Tablet & Co. dürfen Sie nur während der Fahrt benutzen, wenn Sie sie nicht in der Hand halten, sondern diese sich in einer Halterung befinden. [Quelle: ADAC](https://www.adac.de/verkehr/recht/verkehrsvorschriften-deutschland/handyverstoss/)
+Smartphone, Tablet & Co. dürfen Sie nur während der Fahrt benutzen, wenn Sie sie nicht in der Hand halten, sondern diese sich in einer Halterung befinden. 
+<br>
+[Quelle: ADAC](https://www.adac.de/verkehr/recht/verkehrsvorschriften-deutschland/handyverstoss/)
 </br>
 </br>
 </br>
 ### Straßenverkehr beobachten (Dashcam)
 Die Beobachtung mit Videokameras ist zudem nur erlaubt, soweit dies zur Wahrnehmung berechtigter Interessen für konkret festgelegte Zwecke erforderlich ist und keine Anhaltspunkte bestehen, dass schutzwürdige Interessen der Betroffenen überwiegen.
+<br>
 [Quelle: ADAC](https://www.adac.de/verkehr/recht/verkehrsvorschriften-deutschland/dashcam/)
 </br>
 </br>
