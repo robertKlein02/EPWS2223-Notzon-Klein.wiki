@@ -21,3 +21,20 @@ Außerdem muss eine Internetverbindung bestehen, um Bilder auswerten zu können,
 **SimpleCV** ist von den Funktionen, der Offline Nutzung und da es kostenlos ist, für das Projekt sehr gut geeignet, allerdings soll es in Kotlin für eine mobile Anwendung geschrieben werden und da es sich dabei um eine reine Python Bibliothek handelt, fällt es raus.
 
 **Google ML Kit** ist kostenlos und offline verfügbar. Es ist ein Software Development Kit, welches unter anderem zur Erkennung von Texten genutzt werden kann. Möglicherweise wird es im Verlauf des Projektes dafür benutzt, die Zahlen von Geschwindigkeitsschildern auslesen zu können und ist somit auf der Liste der Technologien, die verwendet werden können.
+
+## Quellen:
+**Google Cloud Vision:**
+https://cloud.google.com/vision/
+https://www.youtube.com/watch?v=eve8DkkVdhI
+
+**AWS - Amazon Rekognition:**
+https://aws.amazon.com/de/rekognition/?nc=sn&loc=0
+https://aws.amazon.com/de/rekognition/pricing/?nc=sn&loc=4
+
+**SimpleCV:**
+http://simplecv.org/
+https://www.youtube.com/watch?v=vMaZ1ML1W9U
+
+**ML Kit: **
+https://www.heise.de/developer/meldung/Machine-Learning-ML-Kit-kann-offline-uebersetzen-4422483.html
+https://developers.google.com/ml-kit/vision/text-recognition
