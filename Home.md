@@ -36,6 +36,8 @@ Als Bibliothek soll OpenCV benutzt werden, um eine Schilderkennung möglich zu m
 
 # Zielhierarchie
 
+# Geschwindigkeitserkennung Smartphone
+
 # Recherche Rechtsgrundlagen
 ### Handy am Steuer benutzen
 Smartphone, Tablet & Co. dürfen Sie nur während der Fahrt benutzen, wenn Sie sie nicht in der Hand halten, sondern diese sich in einer Halterung befinden. [Quelle: ADAC](https://www.adac.de/verkehr/recht/verkehrsvorschriften-deutschland/handyverstoss/)
