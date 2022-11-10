@@ -51,8 +51,10 @@ Smartphone, Tablet & Co. dürfen Sie nur während der Fahrt benutzen, wenn Sie s
 </br>
 ### Straßenverkehr beobachten (Dashcam)
 Die Beobachtung mit Videokameras ist zudem nur erlaubt, soweit dies zur Wahrnehmung berechtigter Interessen für konkret festgelegte Zwecke erforderlich ist und keine Anhaltspunkte bestehen, dass schutzwürdige Interessen der Betroffenen überwiegen.
-<br>
 [Quelle: ADAC](https://www.adac.de/verkehr/recht/verkehrsvorschriften-deutschland/dashcam/)
+<br>
+Da wir mit diesem Projekt einen bestimmten Zweck verfolgen und keine Daten dauerhaft speichern besteht auch kein Anhaltspunkt, der gegen das Interesse der Betroffen spricht.
+<br>
 </br>
 </br>
 </br>
