@@ -24,17 +24,17 @@ Außerdem muss eine Internetverbindung bestehen, um Bilder auswerten zu können,
 
 ## Quellen:
 **Google Cloud Vision:**
-https://cloud.google.com/vision/
-https://www.youtube.com/watch?v=eve8DkkVdhI
+- https://cloud.google.com/vision/
+- https://www.youtube.com/watch?v=eve8DkkVdhI
 
 **AWS - Amazon Rekognition:**
-https://aws.amazon.com/de/rekognition/?nc=sn&loc=0
-https://aws.amazon.com/de/rekognition/pricing/?nc=sn&loc=4
+- https://aws.amazon.com/de/rekognition/?nc=sn&loc=0
+- https://aws.amazon.com/de/rekognition/pricing/?nc=sn&loc=4
 
 **SimpleCV:**
-http://simplecv.org/
-https://www.youtube.com/watch?v=vMaZ1ML1W9U
+- http://simplecv.org/
+- https://www.youtube.com/watch?v=vMaZ1ML1W9U
 
 **ML Kit: **
-https://www.heise.de/developer/meldung/Machine-Learning-ML-Kit-kann-offline-uebersetzen-4422483.html
-https://developers.google.com/ml-kit/vision/text-recognition
+- https://www.heise.de/developer/meldung/Machine-Learning-ML-Kit-kann-offline-uebersetzen-4422483.html
+- https://developers.google.com/ml-kit/vision/text-recognition
