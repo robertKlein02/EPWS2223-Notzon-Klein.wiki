@@ -20,3 +20,12 @@
 |`27.02.2023`|  `4`  | Roua Al Dakhel Allah | 
 |`27.02.2023`|  `4`  |     Robert Klein     | 
 |`27.02.2023`|  `4`  |     Jonas Notzon     | 
+
+
+<br>
+<br>
+
+# Zielhierarchie
+
+<br>
+<br>
