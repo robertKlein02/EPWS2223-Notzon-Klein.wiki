@@ -47,16 +47,23 @@ Als Bibliothek soll OpenCV benutzt werden, um eine Schilderkennung möglich zu m
 # Funktionsweise mit OpenCV
 Da Verkehrszeichen immer bestimmt geformt sind, werden wir mit OpenCV nur nach diesen Formen suchen und deren Inhalt weiterverarbeiten. Sollte der Inhalt einem im Programm hinterlegten Datensatz zugeordnet werden können, dann wird eingeschätzt, ob dieser für die Fahrsituation plausibel ist. Das Verkehrszeichen wird erst im Display angezeigt, wenn alle Sicherheitsfunktionen ein positives Ergebnis liefern und eine Falschmeldung unwahrscheinlich ist. Das Erkennen von Objekten mit OpenCV ist nicht cloudbasiert und benötigt somit keine andauernde Internetverbindung. Eine zusätzliche Netzwerkbelastung könnte sich negativ auf die Geschwindigkeitsermittlung auswirken. 
 <br>
+
+[Screenshot_Circle_Detector](https://github.com/robertKlein02/EPWS2223-Notzon-Al_Dakhel_Allah-Klein/blob/master/Artefakte/Screenshot/Screenshot_Circle_Detector.jpg)
+
 <br>
+<br>
+
 # Geschwindigkeitserkennung Smartphone
 Um die gefahrene Geschwindigkeit ermitteln zu können, wird eine durchgehende Internetverbindung benötigt. Das Smartphone bearbeitet in einem zeitlichen Intervall die Standorte des Nutzers, um die zurückgelegte Strecke in einer bestimmten Zeit zu ermitteln. Anschließend werden diese Daten auf die gewünschte Geschwindigkeitseinheit umgerechnet.
 <br>
+
 [Screenshot_Location](https://github.com/robertKlein02/EPWS2223-Notzon-Al_Dakhel_Allah-Klein/blob/master/Artefakte/Screenshot/Screenshot_Location.jpg?raw=true) (Später als Service im Hintergrund)
 <br>
 <br>
 # Recherche Rechtsgrundlagen
 ### Handy am Steuer benutzen
-_Smartphone, Tablet & Co. dürfen Sie nur während der Fahrt benutzen, wenn Sie sie nicht in der Hand halten, sondern diese sich in einer Halterung befinden._
+_"Smartphone, Tablet & Co. dürfen Sie nur während der Fahrt benutzen, wenn Sie sie nicht in der Hand halten, sondern diese sich in einer Halterung befinden." (ADAC)_
+<br>
 [Quelle: ADAC](https://www.adac.de/verkehr/recht/verkehrsvorschriften-deutschland/handyverstoss/)
 <br>
 <br>
@@ -64,7 +71,8 @@ Um Bilder, die während der Fahrt gemacht werden, zuverlässig auswerten zu kön
 </br>
 </br>
 ### Straßenverkehr beobachten (Dashcam)
-_Die Beobachtung mit Videokameras ist zudem nur erlaubt, soweit dies zur Wahrnehmung berechtigter Interessen für konkret festgelegte Zwecke erforderlich ist und keine Anhaltspunkte bestehen, dass schutzwürdige Interessen der Betroffenen überwiegen._
+_"Die Beobachtung mit Videokameras ist zudem nur erlaubt, soweit dies zur Wahrnehmung berechtigter Interessen für konkret festgelegte Zwecke erforderlich ist und keine Anhaltspunkte bestehen, dass schutzwürdige Interessen der Betroffenen überwiegen." (ADAC)_
+<br>
 [Quelle: ADAC](https://www.adac.de/verkehr/recht/verkehrsvorschriften-deutschland/dashcam/)
 <br>
 
