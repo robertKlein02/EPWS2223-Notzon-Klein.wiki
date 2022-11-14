@@ -13,8 +13,8 @@ _"Die Beobachtung mit Videokameras ist zudem nur erlaubt, soweit dies zur Wahrne
 <br>
 
 Da wir mit diesem Projekt einen bestimmten Zweck verfolgen und keine Daten dauerhaft speichern, besteht auch kein Anhaltspunkt, der gegen das Interesse der Betroffen spricht.
-<br>
 
+<br>
 <br>
 <br>
 
@@ -22,7 +22,6 @@ Da wir mit diesem Projekt einen bestimmten Zweck verfolgen und keine Daten dauer
 Die Besonderheit von unserem System ist neben der kostenlosen Verfügbarkeit ein Zusammenspiel von gespeicherten und live ausgewerteten Daten. Darüber hinaus wird durch Algorithmen ausgewertet, ob diese Daten der aktuellen Verkehrssituation entsprechen und ungefährlich sind.  Dieses System hebt sich somit durch unterschiedliche Datenquellen, Sicherheitsfunktionen und einer kostenlosen Verfügbarkeit von anderen Produkten ab.
 
 <br>
-
 <br>
 <br>
 
@@ -31,22 +30,14 @@ Die Besonderheit von unserem System ist neben der kostenlosen Verfügbarkeit ein
 Dieses System richtet sich an junge Personen, die noch wenig Erfahrung im Straßenverkehr haben. Üblicherweise besitzen diese Personengruppen nicht die finanziellen Mittel, um sich teurere Assistenzsysteme zu beschaffen, da diese mit dem Erwerb einen neuen KFZ verbunden sind. 
 
 <br>
-
 <br>
 <br>
 
 
 ## Ziel unserer App
-- mehr Sicherheit
-- Unfälle vermeiden und reduzieren
-- Hilft Behinderten, besser zu fahren
-- Verkehr besser regeln
-- neue Fahrer helfen
+Jungen Autofahrern die Möglichkeit bieten, auf Technik zuzugreifen, die normalerweise mit erheblichen Kosten verbunden sind. Dadurch soll das Risiko von Unfällen bestmöglich reduziert werden. 
 
-## Rentabilität
-Das App ist kostenlos, so dass jeder es benutzen kann, und davon profitieren.
-Kostenlose Apps werden häufiger genutzt und sind für jeder zur Verfügung.
-Um viele Menschen von dem App profitieren können, wird unsere App kostenlos gemacht.
+<br>
 <br>
 <br>
 
