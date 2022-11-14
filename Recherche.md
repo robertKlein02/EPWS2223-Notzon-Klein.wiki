@@ -19,15 +19,22 @@ Da wir mit diesem Projekt einen bestimmten Zweck verfolgen und keine Daten dauer
 <br>
 
 # Alleinstellungsmerkmal
+Die Besonderheit von unserem System ist neben der kostenlosen Verfügbarkeit ein Zusammenspiel von gespeicherten und live ausgewerteten Daten. Darüber hinaus wird durch Algorithmen ausgewertet, ob diese Daten der aktuellen Verkehrssituation entsprechen und ungefährlich sind.  Dieses System hebt sich somit durch unterschiedliche Datenquellen, Sicherheitsfunktionen und einer kostenlosen Verfügbarkeit von anderen Produkten ab.
+
 <br>
-## Zielgruppenfokus
-Die Wunschkunden sind alle Menschen.
-Die Fahrer, die das Transportmittel benutzen, können damit besser fahren.
-Die Menschen die unterwegs sind
-wie die Kinder zum Beispiel oder Behinderten, werden mehr Sicherheit haben.
-Junge Autofahrer mit überschaubaren Einkommen.
-Durch die Verkehrsunfallstatistik ist bekannt, dass 18- bis 24-jährige Kraftfahrzeugführer, bei der Verursachung von Unfällen eine führende Rolle spielen. So wurde etwa ein Viertel aller Verkehrsunfälle mit Personenschaden von dieser Bevölkerungsgruppe verursacht.
-Das System versucht, das Problem aufzulösen.
+
+<br>
+<br>
+
+# Zielgruppenfokus
+
+Dieses System richtet sich an junge Personen, die noch wenig Erfahrung im Straßenverkehr haben. Üblicherweise besitzen diese Personengruppen nicht die finanziellen Mittel, um sich teurere Assistenzsysteme zu beschaffen, da diese mit dem Erwerb einen neuen KFZ verbunden sind. 
+
+<br>
+
+<br>
+<br>
+
 
 ## Ziel unserer App
 - mehr Sicherheit
