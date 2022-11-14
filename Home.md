@@ -1,6 +1,6 @@
 # Exposee
 
-Projekt von: Roua Al Dakhel Allah, Jonas Notzon, Robert Klein
+Projekt von: Jonas Notzon, Robert Klein
 
 
 **Zielsetzung:**
