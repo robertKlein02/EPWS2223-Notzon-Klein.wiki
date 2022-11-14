@@ -35,7 +35,7 @@ Dieses System richtet sich an junge Personen, die noch wenig Erfahrung im Straß
 
 
 # Ziel unserer App
-
+Assistenzsysteme für alle Personen zugänglich zu machen und somit positiv zur Verkehrssicherheit beizutragen.
 <br>
 <br>
 <br>
