@@ -34,7 +34,7 @@ Dieses System richtet sich an junge Personen, die noch wenig Erfahrung im Straß
 <br>
 
 
-## Ziel unserer App
+# Ziel unserer App
 Jungen Autofahrern die Möglichkeit bieten, auf Technik zuzugreifen, die eine Signifikante Rolle im Straßenverkehr spielt. Dadurch soll das Risiko von Unfällen bestmöglich reduziert werden.
 
 <br>
