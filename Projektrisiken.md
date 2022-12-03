@@ -11,9 +11,8 @@
 **Kommunikation:**
 1. Die Anforderungen der Nutzer werden falsch interpretiert und somit auch nicht sinnvoll umgesetzt. 
 2. Zu viel Kommunikation im Team und mit den Stakeholdern kann das Projekt künstlich in die Länge ziehen, da sehr viel in kurzer Zeit geändert wird. 
-3. Zu wenig Kommunikation im Team und mit den Stakeholdern kann sich negativ auf die Benutzbarkeit auswirken, da eventuell Bedürfnisse nicht beachtet werden. 
-Darüber hinaus könnte eine mangelte Kommunikation sich negativ auf die Zufriedenheit der Teammitglieder auswirken. 
-4.	
+3. Zu wenig mit den Stakeholdern kann sich negativ auf die Benutzbarkeit auswirken, da eventuell Bedürfnisse nicht beachtet werden. 
+4. Mangelte Kommunikation im Team kann sich negativ auf die Zufriedenheit der Teammitglieder auswirken.
 
 <br>
 <br>
