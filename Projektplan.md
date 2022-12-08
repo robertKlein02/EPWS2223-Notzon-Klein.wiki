@@ -13,18 +13,24 @@
 |     \|     |   \|  | \|                   | Projektplan
 |     \|     |   \|  | \|                   | Präsentationslayout Audit 1
 |     \|     |   \|  | \|                   | Domänenmodell (Soll/Ist-Zustand)
-|`12.12.2022`|  `2`  |         TEAM         | Architekturmodell
-|     \|     |   \|  |         TEAM         | Kommunikationsmodell
-|     \|     |   \|  |         TEAM         | Weiterentwicklung Domänenmodell
-|     \|     |   \|  |         TEAM         | PoC Verbesserungen
-|     \|     |   \|  |         TEAM         | PoC Begründung
-|     \|     |   \|  |         TEAM         | PoC Abdeckung Probleme/Soll-Zustand
+|`12.12.2022`|  `2`  |     Jonas Notzon     | Technik
+|     \|     |   \|  | \|                   | Kommunikationsmodell
+|     \|     |   \|  | \|                   | Weiterentwicklung Domänenmodell
+|     \|     |   \|  | \|                   | Weiterentwicklung Projektplan
+|     \|     |   \|  | \|                   | Präsentationslayout Audit 2
+|     \|     |   \|  |     Robert Klein     | PoC Verbesserungen
+|     \|     |   \|  | \|                   | PoC Begründung
+|     \|     |   \|  | \|                   | PoC Abdeckung Probleme/Soll-Zustand
+|     \|     |   \|  | \|                   | Geschwindigkeitswarnung
+|     \|     |   \|  | \|                   | Texterkennung (Km/h) auf Schildern
+|     \|     |   \|  | \|                   | Projektrisiken
+|`16.01.2023`|  `3`  |         TEAM         | Prototyp
+|     \|     |   \|  |         TEAM         | Durchführung PoC
+|     \|     |   \|  |         TEAM         | Weiterentwicklung Modelle
+|     \|     |   \|  |         TEAM         | Begründung Modelle
+|     \|     |   \|  |         TEAM         | Modellierung Anwendungslogik
+|     \|     |   \|  |         TEAM         | Präsentationslayout Audit 3
 |     \|     |   \|  |         TEAM         | Weiterentwicklung Projektplan
-|     \|     |   \|  |         TEAM         | Geschwindigkeitswarnung
-|     \|     |   \|  |         TEAM         | Texterkennung (Km/h) auf Schildern
-|     \|     |   \|  |         TEAM         | Präsentationslayout Audit 2
-|     \|     |   \|  |         TEAM         | Projektrisiken
-
 
 <br>
 <br>
