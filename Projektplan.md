@@ -24,13 +24,19 @@
 |     \|     |   \|  | \|                   | Geschwindigkeitswarnung
 |     \|     |   \|  | \|                   | Texterkennung (Km/h) auf Schildern
 |     \|     |   \|  | \|                   | Projektrisiken
-|`16.01.2023`|  `3`  |         TEAM         | Prototyp
-|     \|     |   \|  |         TEAM         | Durchführung PoC
-|     \|     |   \|  |         TEAM         | Weiterentwicklung Modelle
-|     \|     |   \|  |         TEAM         | Begründung Modelle
+|`16.01.2023`|  `3`  |     Robert Klein     | Prototyp
+|     \|     |   \|  | \|                   | Durchführung PoC
 |     \|     |   \|  |         TEAM         | Modellierung Anwendungslogik
-|     \|     |   \|  |         TEAM         | Präsentationslayout Audit 3
-|     \|     |   \|  |         TEAM         | Weiterentwicklung Projektplan
+|     \|     |   \|  |     Jonas Notzon     | Weiterentwicklung Modelle
+|     \|     |   \|  | \|                   | Begründung Modelle
+|     \|     |   \|  | \|                   | Präsentationslayout Audit 3
+|     \|     |   \|  | \|                   | Weiterentwicklung Projektplan
+|`27.02.2023`|  `4`  |         TEAM         | Implementierung der Modelle
+|     \|     |   \|  |         TEAM         | Funktionstest
+|     \|     |   \|  |         TEAM         | Fazit Projekt und Ziele
+|     \|     |   \|  |         TEAM         | Poster Erstellung
+|     \|     |   \|  |         TEAM         | Präsentationslayout Audit 4
+
 
 <br>
 <br>
