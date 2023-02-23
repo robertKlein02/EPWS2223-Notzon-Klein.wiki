@@ -31,11 +31,11 @@
 |     \|     |   \|  | \|                   | Begründung Modelle
 |     \|     |   \|  | \|                   | Präsentationslayout Audit 3
 |     \|     |   \|  | \|                   | Weiterentwicklung Projektplan
-|`27.02.2023`|  `4`  |         TEAM         | Implementierung der Modelle
-|     \|     |   \|  |         TEAM         | Funktionstest
-|     \|     |   \|  |         TEAM         | Fazit Projekt und Ziele
+|`27.02.2023`|  `4`  |     Robert Klein     | Implementierung der Modelle
+|     \|     |   \|  | \|                   | Funktionstest
+|     \|     |   \|  |     Jonas Notzon     | Fazit Projekt und Ziele
+|     \|     |   \|  | \|                   | Präsentationslayout Audit 4
 |     \|     |   \|  |         TEAM         | Poster Erstellung
-|     \|     |   \|  |         TEAM         | Präsentationslayout Audit 4
 
 
 <br>
